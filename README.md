@@ -370,3 +370,5 @@ Tests run entirely in-memory — no Redis required.
 <!-- Last updated: 2026-12-19 -->
 
 <!-- Last updated: 2026-12-21 -->
+
+<!-- Last updated: 2026-12-23 -->
